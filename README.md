@@ -17,7 +17,7 @@
 
 Para obtener el programa y empezar a usarlo ahora mismo, podés adquirirlo de forma directa y segura a través de nuestra tienda oficial:
 
-👉 **[COMPRAR SHADOWS FOLDER ORGANIZER AQUÍ]([https://payhip.com/b/Y0cSn)**
+👉 **[COMPRAR SHADOWS FOLDER ORGANIZER AQUÍ] https://payhip.com/b/Y0cSn**
 
 *El pago se procesa de forma automática y recibís el archivo `.rar` al instante.*
 
